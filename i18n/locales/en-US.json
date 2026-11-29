@@ -21,7 +21,7 @@
     "pathPlaceholder": "app\\components\\Example.vue",
     "removeClass": "Remove classes (class=\"\" and :class=\"\")",
     "removeComments": "Remove comments (HTML, CSS, and JS)",
-    "copy": "Copy text for AI",
+    "copy": "Copy text",
     "copied": "Copied!",
     "download": "Download .txt",
     "download_filename": "ai-code-context.txt",

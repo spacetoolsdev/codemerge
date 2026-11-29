@@ -10,7 +10,7 @@ const { site } = useAppConfig()
             <div class="flex items-center gap-3">
                 <NuxtLink :to="localePath('/codemerge')" class="flex items-center gap-2 cursor-pointer select-none"
                     :aria-label="$t('breadcrumbs.home')">
-                    <img src="/codemerge/logo.svg" :alt="`CodeMerge - ${site.name}`" class="h-6 sm:h-7 w-auto" />
+                    <img src="/codemerge/codemerge-logo.svg" :alt="`CodeMerge - ${site.name}`" class="h-6 sm:h-7 w-auto" />
                 </NuxtLink>
             </div>
 
