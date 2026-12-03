@@ -13,11 +13,9 @@ useSeoMeta({
     ogTitle: () => t('codemerge.seo.title'),
     ogDescription: () => t('codemerge.seo.description'),
     ogImage: ogImageUrl,
-    ogImageAlt: () => t('codemerge.seo.ogAlt'),
-    twitterTitle: () => t('codemerge.seo.title'),
-    twitterDescription: () => t('codemerge.seo.description'),
-    twitterImage: ogImageUrl,
-    twitterImageAlt: () => t('codemerge.seo.ogAlt')
+    ogImageWidth: 1200,
+    ogImageHeight: 630,
+    ogImageAlt: () => t('codemerge.seo.ogAlt')
 })
 
 useSchemaOrg([
