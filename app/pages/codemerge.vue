@@ -57,7 +57,7 @@ const {
 const uploadZones = computed(() => [
     {
         key: 'files',
-        icon: 'material-symbols-light:draft-outline-rounded',
+        icon: 'tabler:file',
         title: t('codemerge.selectFilesTitle'),
         desc: t('codemerge.selectFilesDesc'),
         accept: '.ts,.js,.vue,.json,.css,.html,.md',
@@ -65,7 +65,7 @@ const uploadZones = computed(() => [
     },
     {
         key: 'folder',
-        icon: 'material-symbols-light:folder-open-outline-rounded',
+        icon: 'tabler:folder-open',
         title: t('codemerge.selectFolderTitle'),
         desc: t('codemerge.selectFolderDesc'),
         accept: undefined,
@@ -171,19 +171,19 @@ const formatOptions = computed(() => [
                             :disabled="Boolean(searchQuery.trim()) || index === 0"
                             :aria-label="$t('codemerge.moveUp')"
                             class="h-7 w-7 inline-flex items-center justify-center text-app-text-secondary hover:text-app-text disabled:opacity-30 disabled:cursor-not-allowed rounded-md hover:bg-app-bg transition-colors cursor-pointer">
-                            <Icon name="material-symbols-light:keyboard-arrow-up-rounded" class="text-lg" />
+                            <Icon name="tabler:chevron-up" class="text-lg" />
                         </button>
 
                         <button type="button" @click="moveDown(item.id)"
                             :disabled="Boolean(searchQuery.trim()) || index === filteredFiles.length - 1"
                             :aria-label="$t('codemerge.moveDown')"
                             class="h-7 w-7 inline-flex items-center justify-center text-app-text-secondary hover:text-app-text disabled:opacity-30 disabled:cursor-not-allowed rounded-md hover:bg-app-bg transition-colors cursor-pointer">
-                            <Icon name="material-symbols-light:keyboard-arrow-down-rounded" class="text-lg" />
+                            <Icon name="tabler:chevron-down" class="text-lg" />
                         </button>
 
                         <button type="button" @click="removeFile(item.id)" :aria-label="$t('codemerge.removeFile')"
                             class="h-7 w-7 inline-flex items-center justify-center text-rose-500 hover:bg-rose-500/10 rounded-md transition-colors cursor-pointer">
-                            <Icon name="material-symbols-light:close-rounded" class="text-base" />
+                            <Icon name="tabler:x" class="text-base" />
                         </button>
                     </div>
                 </div>
@@ -204,14 +204,14 @@ const formatOptions = computed(() => [
                     <button type="button" @click="copyOutput" :disabled="selectedCount === 0"
                         class="h-9 px-3 rounded-lg bg-app-bg hover:bg-app-card disabled:opacity-40 disabled:cursor-not-allowed font-medium text-xs text-app-text border border-app-border transition-all cursor-pointer flex items-center gap-1.5">
                         <Icon
-                            :name="copied ? 'material-symbols-light:check-rounded' : 'material-symbols-light:content-copy-outline-rounded'"
+                            :name="copied ? 'tabler:check' : 'tabler:copy'"
                             class="text-lg" />
                         {{ copied ? $t('codemerge.copied') : $t('codemerge.copy') }}
                     </button>
 
                     <button type="button" @click="downloadTxt" :disabled="selectedCount === 0"
                         class="h-9 px-3.5 rounded-lg bg-codemerge-brand hover:bg-codemerge-brand-hover disabled:opacity-40 disabled:cursor-not-allowed font-medium text-xs text-white transition-all cursor-pointer flex items-center gap-1.5">
-                        <Icon name="material-symbols-light:download-rounded" class="text-lg" />
+                        <Icon name="tabler:download" class="text-lg" />
                         {{ $t('codemerge.download') }}
                     </button>
                 </div>
