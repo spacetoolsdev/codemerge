@@ -1,42 +1,42 @@
 {
-  "codemerge": {
-    "title": "CodeMerge",
-    "subtitle": "Junte arquivos de código em um único prompt formatado para IA",
-    "loading": "Processando arquivos...",
-    "selectFilesTitle": "Selecionar arquivos",
-    "selectFilesDesc": ".ts, .js, .vue, .json, .css, .html ou .md",
-    "selectFolderTitle": "Carregar pasta inteira",
-    "selectFolderDesc": "Mantém a estrutura de pastas original",
-    "mappedFiles": "Arquivos mapeados",
-    "selectedSummary": "{selected} de {total} selecionados",
-    "searchPlaceholder": "Filtrar por nome ou pasta...",
-    "selectAll": "Marcar todos",
-    "deselectAll": "Desmarcar todos",
-    "clearAll": "Limpar tudo",
-    "deselectFolder": "Desmarcar pasta",
-    "deselectFolderTitle": "Desmarcar todos os arquivos desta pasta",
-    "moveUp": "Mover para cima",
-    "moveDown": "Mover para baixo",
-    "removeFile": "Remover arquivo",
-    "pathPlaceholder": "app\\components\\Exemplo.vue",
-    "removeClass": "Remover classes (class=\"\" e :class=\"\")",
-    "removeComments": "Remover comentários (HTML, CSS e JS)",
-    "copy": "Copiar texto",
-    "copied": "Copiado!",
-    "download": "Baixar .txt",
-    "download_filename": "contexto-codigo-ia.txt",
-    "emptyState": "Nenhum arquivo carregado ainda.",
-    "footer": "Space Tools. Todos os direitos reservados.",
-    "seo": {
-      "title": "CodeMerge - Agrupador de códigos para IA",
-      "description": "Combine múltiplos arquivos e pastas do seu projeto em um único contexto formatado para prompts de IA, com limpeza opcional de comentários e classes.",
-      "ogAlt": "Prévia da ferramenta CodeMerge do Space Tools agrupando arquivos de código"
-    },
-    "aria": {
-      "github": "GitHub do CodeMerge",
-      "home": "Voltar para a página inicial",
-      "language": "Selecionar idioma",
-      "theme": "Alternar tema"
+    "codemerge": {
+        "title": "CodeMerge",
+        "subtitle": "Junte arquivos de código em um único prompt formatado para IA",
+        "loading": "Processando arquivos...",
+        "selectFilesTitle": "Selecionar arquivos",
+        "selectFilesDesc": ".ts, .js, .vue, .json, .css, .html ou .md",
+        "selectFolderTitle": "Carregar pasta inteira",
+        "selectFolderDesc": "Mantém a estrutura de pastas original",
+        "mappedFiles": "Arquivos mapeados",
+        "selectedSummary": "{selected} de {total} selecionados",
+        "searchPlaceholder": "Filtrar por nome ou pasta...",
+        "selectAll": "Marcar todos",
+        "deselectAll": "Desmarcar todos",
+        "clearAll": "Limpar tudo",
+        "deselectFolder": "Desmarcar pasta",
+        "deselectFolderTitle": "Desmarcar todos os arquivos desta pasta",
+        "moveUp": "Mover para cima",
+        "moveDown": "Mover para baixo",
+        "removeFile": "Remover arquivo",
+        "pathPlaceholder": "app\\components\\Exemplo.vue",
+        "removeClass": "Remover classes (class=\"\" e :class=\"\")",
+        "removeComments": "Remover comentários (HTML, CSS e JS)",
+        "copy": "Copiar texto",
+        "copied": "Copiado!",
+        "download": "Baixar .txt",
+        "download_filename": "contexto-codigo-ia.txt",
+        "emptyState": "Nenhum arquivo carregado ainda.",
+        "footer": "Space Tools. Todos os direitos reservados.",
+        "seo": {
+            "title": "CodeMerge - Agrupador de códigos para IA",
+            "description": "Combine múltiplos arquivos e pastas do seu projeto em um único contexto formatado para prompts de IA, com limpeza opcional de comentários e classes.",
+            "ogAlt": "Prévia da ferramenta CodeMerge do Space Tools agrupando arquivos de código"
+        },
+        "aria": {
+            "selectLanguage": "Selecionar idioma",
+            "toggleTheme": "Alternar tema",
+            "backHome": "Voltar para a Space Tools",
+            "githubRepo": "Repositório do CodeMerge no GitHub"
+        }
     }
-  }
 }

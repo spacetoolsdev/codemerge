@@ -1,42 +1,42 @@
 {
-  "codemerge": {
-    "title": "CodeMerge",
-    "subtitle": "Merge code files into a single formatted prompt for AI",
-    "loading": "Processing files...",
-    "selectFilesTitle": "Select files",
-    "selectFilesDesc": ".ts, .js, .vue, .json, .css, .html or .md",
-    "selectFolderTitle": "Upload entire folder",
-    "selectFolderDesc": "Preserves the original folder structure",
-    "mappedFiles": "Mapped files",
-    "selectedSummary": "{selected} of {total} selected",
-    "searchPlaceholder": "Filter by name or folder...",
-    "selectAll": "Select all",
-    "deselectAll": "Deselect all",
-    "clearAll": "Clear all",
-    "deselectFolder": "Deselect folder",
-    "deselectFolderTitle": "Deselect all files in this folder",
-    "moveUp": "Move up",
-    "moveDown": "Move down",
-    "removeFile": "Remove file",
-    "pathPlaceholder": "app\\components\\Example.vue",
-    "removeClass": "Remove classes (class=\"\" and :class=\"\")",
-    "removeComments": "Remove comments (HTML, CSS, and JS)",
-    "copy": "Copy text",
-    "copied": "Copied!",
-    "download": "Download .txt",
-    "download_filename": "ai-code-context.txt",
-    "emptyState": "No files loaded yet.",
-    "footer": "Space Tools. All rights reserved.",
-    "seo": {
-      "title": "CodeMerge - Code merger for AI prompts",
-      "description": "Combine multiple project files and folders into a single clean context formatted for AI prompts, with optional comment and class removal.",
-      "ogAlt": "Preview of Space Tools CodeMerge combining code files"
-    },
-    "aria": {
-      "github": "CodeMerge GitHub",
-      "home": "Back to home",
-      "language": "Select language",
-      "theme": "Toggle theme"
+    "codemerge": {
+        "title": "CodeMerge",
+        "subtitle": "Merge code files into a single formatted prompt for AI",
+        "loading": "Processing files...",
+        "selectFilesTitle": "Select files",
+        "selectFilesDesc": ".ts, .js, .vue, .json, .css, .html or .md",
+        "selectFolderTitle": "Upload entire folder",
+        "selectFolderDesc": "Preserves the original folder structure",
+        "mappedFiles": "Mapped files",
+        "selectedSummary": "{selected} of {total} selected",
+        "searchPlaceholder": "Filter by name or folder...",
+        "selectAll": "Select all",
+        "deselectAll": "Deselect all",
+        "clearAll": "Clear all",
+        "deselectFolder": "Deselect folder",
+        "deselectFolderTitle": "Deselect all files in this folder",
+        "moveUp": "Move up",
+        "moveDown": "Move down",
+        "removeFile": "Remove file",
+        "pathPlaceholder": "app\\components\\Example.vue",
+        "removeClass": "Remove classes (class=\"\" and :class=\"\")",
+        "removeComments": "Remove comments (HTML, CSS, and JS)",
+        "copy": "Copy text",
+        "copied": "Copied!",
+        "download": "Download .txt",
+        "download_filename": "ai-code-context.txt",
+        "emptyState": "No files loaded yet.",
+        "footer": "Space Tools. All rights reserved.",
+        "seo": {
+            "title": "CodeMerge - Code merger for AI prompts",
+            "description": "Combine multiple project files and folders into a single clean context formatted for AI prompts, with optional comment and class removal.",
+            "ogAlt": "Preview of Space Tools CodeMerge combining code files"
+        },
+        "aria": {
+            "selectLanguage": "Select language",
+            "toggleTheme": "Toggle theme",
+            "backHome": "Back to Space Tools",
+            "githubRepo": "CodeMerge GitHub repository"
+        }
     }
-  }
 }
